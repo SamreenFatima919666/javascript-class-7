@@ -15,7 +15,7 @@
 // console.log("data=", data =undefined,"data type=", typeof (data=undefined))
 
 
-// 💃💃💃🏻 dink kajika
+
 
 // let arr=['salar sakindar',21,'hashim',2]
 // document.writeln
@@ -31,4 +31,5 @@ let schoolName = {
     sixth: "Bahria school",
 
 }
+
 console.log(schoolName)
